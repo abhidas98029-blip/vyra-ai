@@ -190,3 +190,118 @@ body.page-creations:before{background:radial-gradient(ellipse at 85% 10%,rgba(17
 @media(max-width:1180px){.page-editor .editor-grid{grid-template-columns:170px minmax(0,1fr) 260px!important}.page-editor .editor-import-actions .button{padding:8px!important}}
 @media(max-width:900px){.page-editor .editor-grid{grid-template-columns:1fr 250px!important}.page-editor .editor-library-panel{display:none!important}.page-editor .editor-toolbar{align-items:flex-start!important;flex-direction:column!important}.page-editor .editor-import-actions{justify-content:flex-start!important;flex-wrap:wrap!important}}
 @media(max-width:680px){.page-editor{height:auto!important;min-height:100vh!important;overflow:auto!important}.page-editor .page-main,.page-editor .editor-app{height:auto!important;min-height:100vh!important;overflow:visible!important}.page-editor .editor-grid{display:flex!important;flex-direction:column!important;overflow:visible!important}.page-editor .editor-main-panel{min-height:690px!important}.page-editor .editor-stage{min-height:300px!important;flex:1 0 300px!important}.page-editor .editor-inspector-panel{max-height:460px!important}.page-editor .timeline-panel{flex:0 0 230px!important}.page-editor .editor-toolbar{position:relative!important}.page-editor .editor-import-actions{width:100%!important}}
+
+
+/* =========================================================
+   VYRA 2.0 VISUAL SYSTEM — premium midnight / violet edition
+   Additive layer: preserves existing page behavior and controls.
+   ========================================================= */
+:root{
+ --bg:#05050c;--panel:#0d0c19;--panel2:#141126;--line:rgba(190,174,255,.16);
+ --text:#f6f3ff;--muted:#a6a0bc;--purple:#a78bfa;--cyan:#67e8f9;
+ --violet:#7c3aed;--font:'DM Sans',sans-serif;--display:'Space Grotesk',sans-serif;
+ color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#05050c;color:#f6f3ff}
+body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:
+ radial-gradient(ellipse at 14% 8%,rgba(91,33,182,.19),transparent 34%),
+ radial-gradient(ellipse at 86% 24%,rgba(8,145,178,.09),transparent 30%),
+ radial-gradient(ellipse at 55% 100%,rgba(76,29,149,.13),transparent 38%),
+ linear-gradient(180deg,#070611 0%,#05050c 65%,#080612 100%)}
+.ambient{opacity:.22;filter:blur(125px)}
+.ambient-a{background:#6d28d9}.ambient-b{background:#0891b2}.ambient-c{background:#9333ea}
+.topbar{height:76px;background:rgba(6,5,14,.78);border-bottom:1px solid rgba(192,174,255,.12);box-shadow:0 8px 36px #0003}
+.brand{letter-spacing:2.5px;font-size:20px}
+.brand-mark{border-radius:11px;background:linear-gradient(140deg,#c4b5fd 0%,#8b5cf6 55%,#67e8f9 100%);box-shadow:0 0 32px #8b5cf655}
+.brand-ai{color:#b8a3ff}
+.main-nav{gap:clamp(15px,2.3vw,34px)}
+.nav-link{font-size:12px;letter-spacing:.15px;color:#aaa4c1}
+.nav-link.active{color:#fff;position:relative}
+.nav-link.active:after{content:"";position:absolute;left:0;right:0;bottom:-29px;height:2px;border-radius:2px;background:linear-gradient(90deg,#a78bfa,#67e8f9);box-shadow:0 0 12px #a78bfa88}
+.mode-pill{background:#ffffff05;border-color:#ffffff18;color:#b9b1ce}
+.top-cta{border-color:#8b5cf688;background:linear-gradient(110deg,#8b5cf622,#22d3ee12);border-radius:9px}
+.hero{min-height:720px;padding-top:66px;padding-bottom:90px}
+.hero h1{font-size:clamp(62px,7vw,100px);letter-spacing:-6px;line-height:.94}
+.gradient-text{background-image:linear-gradient(105deg,#c4b5fd 0%,#a78bfa 38%,#818cf8 68%,#67e8f9 100%)}
+.eyebrow{color:#b8a3ff;letter-spacing:2.8px}
+.hero-copy{color:#b2acc6;max-width:470px}
+.button{border-radius:10px}
+.button-primary{background:linear-gradient(110deg,#a78bfa,#7c3aed 58%,#22d3ee);color:#fff;box-shadow:0 12px 42px #7c3aed45,inset 0 1px #ffffff55}
+.button-quiet{border-color:#ffffff20;background:linear-gradient(135deg,#ffffff0a,#ffffff03)}
+.hero-visual{filter:drop-shadow(0 30px 80px #0008)}
+.visual-orbit{border-color:#c4b5fd18}
+.visual-image{box-shadow:0 40px 110px #000b,0 0 0 1px #c4b5fd20}
+.float-card{background:rgba(13,10,28,.86);border-color:#c4b5fd30;box-shadow:0 18px 55px #0008,0 0 30px #7c3aed12}
+.marquee-band{background:linear-gradient(90deg,#8b5cf60b,#22d3ee08,#8b5cf60b);border-color:#c4b5fd1a}
+.marquee-track{color:#aaa1c4}
+.section{padding-top:132px;padding-bottom:132px}
+.section-top{margin-bottom:54px}
+.section-intro{color:#aaa3bf}
+.showcase-card{background:linear-gradient(145deg,rgba(23,17,43,.92),rgba(9,8,18,.96));border-color:#c4b5fd20;box-shadow:0 20px 70px #0003}
+.showcase-card:hover{border-color:#a78bfa88;box-shadow:0 28px 80px #0006,0 0 35px #7c3aed14}
+.showcase-art{filter:saturate(1.08)}
+.round-arrow{border-color:#a78bfa44;color:#c4b5fd}
+.studio-section,.editor-section,.history-section{background:linear-gradient(180deg,#090713,#0d0a1b 48%,#080711);border-color:#c4b5fd14}
+.panel{background:linear-gradient(145deg,rgba(20,15,37,.96),rgba(10,9,20,.97));border-color:#bba5ff24;box-shadow:0 28px 90px #0006}
+.generator-panel,.preview-panel{border-radius:17px}
+.panel-heading h3{font-size:23px}
+.mode-tabs{background:#080711;border-color:#c4b5fd20}
+.mode-tab.active{background:linear-gradient(100deg,#8b5cf633,#22d3ee19);box-shadow:inset 0 0 0 1px #a78bfa55}
+.generator-panel textarea,.options-grid select,.provider-connect input{background:#080711;border-color:#ffffff20;color:#f4efff;border-radius:10px}
+.generator-panel textarea:focus,.generator-panel select:focus{border-color:#a78bfa;box-shadow:0 0 0 3px #8b5cf626}
+.field-label{color:#e7e0f5}
+.provider-connect{border:1px solid #a78bfa30!important;background:linear-gradient(130deg,#8b5cf611,#22d3ee08)!important;border-radius:13px!important}
+.generate-btn{background:linear-gradient(105deg,#a78bfa,#7c3aed 58%,#22d3ee);color:#fff;box-shadow:0 12px 34px #7c3aed38}
+.preview-canvas{box-shadow:inset 0 0 0 1px #ffffff20,0 18px 50px #0005}
+.page-hero{padding-top:86px;padding-bottom:64px}
+.page-hero h1{font-size:clamp(54px,6vw,82px);letter-spacing:-4px}
+.page-hero p{color:#aaa3bf;max-width:620px;line-height:1.8}
+.page-hero-meta{border-color:#c4b5fd20;color:#9991b3}
+.page-main{background:transparent}
+.editor-toolbar,.editor-library-panel,.editor-main-panel,.editor-inspector-panel{
+ background:linear-gradient(145deg,#141027,#0c0a17)!important;border-color:#a78bfa2b!important;
+ box-shadow:0 16px 55px #0005!important
+}
+.page-editor .page-main{background:radial-gradient(ellipse at 50% 0%,#21133b 0%,#090711 48%,#05050b 100%)!important}
+.page-editor .editor-stage{background:radial-gradient(ellipse at 50% 45%,#25164a,#080711 72%)!important;border:1px solid #a78bfa20}
+.page-editor .timeline-panel{background:#090711!important;border-color:#a78bfa25!important}
+.page-editor .timeline-clip,.page-editor .timeline-overlay-clip{background:linear-gradient(100deg,#6d28d9,#8b5cf6)!important;border-color:#c4b5fd66!important}
+.page-editor .control-button{border-color:#a78bfa30!important;background:#ffffff08!important;color:#e5ddf5!important}
+.page-editor .control-button:hover{border-color:#a78bfa!important;background:#8b5cf622!important}
+.page-editor .library-import{background:#8b5cf610!important;border-color:#a78bfa66!important}
+.page-editor .library-import>span{background:#8b5cf633!important;color:#c4b5fd!important}
+.vyra-tools{background:#06050e!important}
+.tools-top{background:rgba(7,5,16,.88)!important;border-color:#a78bfa20!important}
+.tools-rail,.tool-workspace,.tool-output{background:linear-gradient(145deg,#15102a,#0b0916)!important;border-color:#a78bfa25!important}
+.tool-action{background:linear-gradient(105deg,#a78bfa,#7c3aed 60%,#22d3ee)!important;color:white!important}
+.tool-form input,.tool-form textarea,.tool-form select{background:#080711!important;border-color:#ffffff22!important;color:#f6f3ff!important}
+.public-page{color:#f6f3ff}
+.public-page section,.public-grid article{background:linear-gradient(145deg,#15102a,#0b0916)!important;border-color:#a78bfa25!important}
+.public-page p{color:#b1a9c5}
+a,button{transition:color .2s,border-color .2s,background .2s,transform .2s,box-shadow .2s}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #67e8f9;outline-offset:3px}
+@keyframes vyraGlow{0%,100%{opacity:.55;transform:scale(.98)}50%{opacity:1;transform:scale(1.03)}}
+.hero-visual:after{content:"";position:absolute;width:62%;height:62%;border-radius:50%;background:radial-gradient(circle,#8b5cf61a,transparent 68%);filter:blur(22px);z-index:-1;animation:vyraGlow 9s ease-in-out infinite}
+@media(max-width:1050px){
+ .topbar{padding-inline:24px}.main-nav{gap:15px}.mode-pill{display:none}
+ .hero{min-height:650px}.hero h1{font-size:clamp(55px,7vw,78px)}
+}
+@media(max-width:760px){
+ .topbar{height:68px;padding-inline:18px}.main-nav{gap:0}
+ .nav-link.active:after{display:none}
+ .hero{width:calc(100% - 38px);grid-template-columns:1fr;padding-top:48px;min-height:0}
+ .hero h1{font-size:clamp(54px,13vw,76px);letter-spacing:-3.5px}
+ .hero-visual{height:430px;margin-top:18px;transform:scale(.9);transform-origin:top center}
+ .hero-bottom-label{bottom:5px}
+ .section{padding-top:82px;padding-bottom:82px}
+ .section-top{display:block}.section-intro{margin-top:20px}
+ .showcase-grid{grid-template-columns:1fr}
+ .showcase-large .showcase-art,.showcase-art{height:230px}
+ .studio-grid{grid-template-columns:1fr}
+ .generator-panel{padding:18px}
+ .page-hero{padding:62px 22px 42px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
