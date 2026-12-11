@@ -1,6 +1,7 @@
 services:
   - type: web
     name: vyra-ai-public
+    rootDir: VYRA_AI_1.5.0_Public_Launch_Preview/VYRA_AI_1.5.0_Public_Launch_Preview
     runtime: docker
     plan: free
     healthCheckPath: /api/health
