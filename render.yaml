@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: vyra-ai-2-preview
+    runtime: docker
+    rootDir: VYRA_AI_1.5.0_Public_Launch_Preview/VYRA_AI_1.5.0_Public_Launch_Preview
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: VYRA_PUBLIC_MODE
+        value: "1"
