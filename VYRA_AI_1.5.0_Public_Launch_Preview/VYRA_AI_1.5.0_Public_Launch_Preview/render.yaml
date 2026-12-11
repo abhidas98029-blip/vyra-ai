@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: vyra-ai-public
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: VYRA_PUBLIC_MODE
+        value: "1"
+      - key: VYRA_PUBLIC_URL
+        sync: false
